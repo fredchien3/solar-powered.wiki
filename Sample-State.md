@@ -18,14 +18,13 @@
       },
       25: {
         id: 25,
-        username: ""
+        username: "dazdarren"
       }
     },
-    likes: {
+    gamesPurchased: {
         1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
+           userId: 11,
+           gameId: 1
         }
     }
   },
@@ -34,8 +33,7 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 25 }
 }
