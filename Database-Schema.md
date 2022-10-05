@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users
+## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -19,7 +19,7 @@
 + `has_many reviews`
 + `has_many reviewed_games through reviews`
 
-## Games
+## `games`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -31,7 +31,7 @@
 + `has_many game_ownerships`
 + `has_many owners`
 
-## GameOwnerships
+## `game_ownerships`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -45,10 +45,25 @@
 + `belongs_to user_id`
 + `belongs_to game_id`
 
-## Reviews
+## `game_wishlistings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `game_id`            | integer   | not null, indexed, foreign key |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `game_id` references `games`
++ index on `[:user_id, :game_id], unique: true`
++ `belongs_to user_id`
++ `belongs_to game_id`
+
+## `reviews`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `recommended`        | boolean   | not null, indexed              |
 | `body`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `game_id`            | integer   | not null, indexed, foreign key |
@@ -59,3 +74,19 @@
 + index on `[:author_id, :game_id], unique: true`
 + `belongs_to author`
 + `belongs_to game`
+
+## `review_likes`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `helpful`         | boolean   | not null, indexed              |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `review_id`       | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `review_id` references `reviews`
++ index on `[:review_id, :user_id], unique: true`
++ `belongs_to review`
++ `belongs_to user`
