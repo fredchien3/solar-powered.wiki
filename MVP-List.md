@@ -1,11 +1,35 @@
 # MVP List
-Summary: Solar is an online video game storefront that allows users to view, wishlist, and purchase video games of all genres. 
-1. Hosting on Heroku
-2. Users can create an account, log in, log out. Alternatively, users can log in as a guest/demo account to bypass the signup step.
-3. Users can view a variety of video games sorted by genre. The video games will be showcased with pictures, videos, and written descriptions.
-4. Users can add games to cart, delete games from their cart, and purchase games in their cart. When purchased, games are added to their personal library for their viewing pleasure.
-5. Users can write, edit, and delete reviews on an owned game's store page. The proportion of the game's positive and negative reviews are displayed in the main section of the store page.
-6. Users can search for other users, view their profiles (game libraries) and befriend them.
-7. Production README
 
-Bonus: direct messaging for friends. Solar Community forum.
+Solar is an online video game storefront that allows users to shop for, save, and purchase video games of all genres. Users can leave reviews for games that they own.
+
+### 1. Hosting on Heroku
+
+### 2. New account creation, login, and guest/demo login
+  + Users can create an account, log in, log out
+  + Alternatively, users can log in as a guest/demo account to bypass the signup step
+  + Users can't use certain features unless logged in (purchasing games, wishlisting games, liking/disliking game reviews)
+  
+### 3. Viewing games
+  + Users can browse from featured video games on the store home screen
+  + Individual game show pages will showcase pictures, videos, written descriptions, and reviews
+  + The ratio of the game's positive to negative reviews is displayed in the info box (overwhelmingly positive, mixed, slightly negative, etc.)
+
+### 4. Shopping for games
+  + Users can add games to cart, delete games from their cart, and purchase games in their cart
+  + When purchased, games are added to their personal library and they can then leave a review
+  + Users can also add and remove games from their wishlist
+
+### 5. Review games
+  + Users can write, edit, and delete reviews for games they own
+  + Users can like or dislike other reviews
+
+### 6. Search Users
+  + Users can search for other users and view their profiles
+  + User profiles will display their owned games and wishlisted games
+
+### 7. Production README
+
+### Bonus
+  + Friend requests, inbox, friend messaging
+  + Video games sorted by genres/tags
+  + Solar Community forum
