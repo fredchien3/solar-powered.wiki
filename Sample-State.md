@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
     games: {
@@ -21,7 +21,7 @@
         username: "dazdarren"
       }
     },
-    gamesPurchased: {
+    gameOwnerships: {
         1: {
            userId: 11,
            gameId: 1
