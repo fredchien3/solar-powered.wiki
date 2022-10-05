@@ -14,10 +14,12 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ `has_many cart_items` (joins table)
++ `has_many games_in_cart` through `cart_items`
++ `has_many owned_games` through `game_ownerships`
 + `has_many game_ownerships` (joins table)
-+ `has_many owned_games through game_ownerships`
++ `has_many owned_games` through `game_ownerships`
 + `has_many reviews`
-+ `has_many reviewed_games through reviews`
 
 ## `games`
 | column name          | data type | details                        |
@@ -31,12 +33,28 @@
 + `has_many game_ownerships`
 + `has_many owners`
 
+## `cart_items`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `game_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `game_id` references `games`
++ index on `[:user_id, :game_id], unique: true`
++ `belongs_to user_id`
++ `belongs_to game_id`
+
 ## `game_ownerships`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `game_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`  
@@ -51,6 +69,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `game_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`  
