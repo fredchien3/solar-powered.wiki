@@ -1,0 +1,26 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/store`
+  + `GamesIndex`
+    + `GameIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ProfileGamesIndex`
+    + `ProfileGamesIndexItem`
++ `/cart`
+  + `CartComponent`
+  + `CartGamesIndex`
+    + `CartGamesIndexItem`
++ `/wishlist`
+  + `WishlistComponent`
+  + `WishlistGamesIndex`
+    + `WishlistGamesIndexItem`
++ `/library`
+  + `LibraryComponent`
+  + `LibraryGamesIndex`
+    + `LibraryGamesIndexItem`
