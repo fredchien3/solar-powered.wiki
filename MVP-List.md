@@ -2,32 +2,32 @@
 
 Solar is an online video game storefront that allows users to shop for, save, and purchase video games of all genres. Users can leave reviews for games that they own.
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (TBD)
 
-### 2. New account creation, login, and guest/demo login
+### 2. New account creation, login, and guest/demo login (10/11/2022, 2 days)
   + Users can create an account, log in, log out
   + Alternatively, users can log in as a guest/demo account to bypass the signup step
   + Users can't use certain features unless logged in (purchasing games, wishlisting games, liking/disliking game reviews)
   
-### 3. Viewing games
+### 3. Viewing games (10/13/2022, 2 days)
   + Users can browse from featured video games on the store home screen
   + Individual game show pages will showcase pictures, videos, written descriptions, and reviews
   + The ratio of the game's positive to negative reviews is displayed in the info box (overwhelmingly positive, mixed, slightly negative, etc.)
 
-### 4. Shopping for games
+### 4. Shopping for games (10/15/2022, 2 days)
   + Users can add games to cart, delete games from their cart, and purchase games in their cart
   + When purchased, games are added to their personal library and they can then leave a review
   + Users can also add and remove games from their wishlist
 
-### 5. Review games
+### 5. Review games (10/17/2022, 2 days)
   + Users can write, edit, and delete reviews for games they own
   + Users can like or dislike other reviews
 
-### 6. Search Users
+### 6. Search Users (10/19/2022, 2 days)
   + Users can search for other users and view their profiles
   + User profiles will display their owned games and wishlisted games
 
-### 7. Production README
+### 7. Production README (10/21/2022, 2 days)
 
 ### Bonus
   + Friend requests, inbox, friend messaging
