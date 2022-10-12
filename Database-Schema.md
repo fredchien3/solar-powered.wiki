@@ -29,14 +29,16 @@
 | `image_url`          | string    |                                |
 | `price`              | float     | not null                       |
 | `release_date`       | date      | not null                       |
-| `short_description`  | string    | not null                       |
-| `long_description`   | string    | not null                       |
+| `short_description`  | text      | not null                       |
+| `long_description`   | text      | not null                       |
 | `developer`          | string    | not null                       |
 | `publisher`          | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + index on `title`
++ index on `developer`
++ index on `publisher`
 + `has_many game_ownerships`
 + `has_many owners`
 
