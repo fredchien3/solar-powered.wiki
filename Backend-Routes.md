@@ -16,11 +16,13 @@
 + `GET /api/games/:id` - returns game
 
 ### `cartItems`
-+ `POST /api/cart` - add a game to cart
-+ `DELETE /api/cart` - remove a game from cart
++ `POST /api/cart` (gameId) - add a game to the cart of the current user
++ `GET /api/cart` - view the cart of the current user
++ `DELETE /api/cart` (gameId) - remove a game from cart of the current user
 
 ### `libraryItems`
-+ `POST /api/game_purchases` - purchase a game
++ `POST /api/purchase` (gameId) - add a game to the library of the current user
++ `GET /api/library/:user_id` - fetch a user's owned games
 
 ### `wishlistItems`
 + `POST /api/wishlist` - wishlist a game
