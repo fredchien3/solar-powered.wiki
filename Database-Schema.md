@@ -35,6 +35,9 @@
 | `publisher`          | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+| `main_image_url`     | string    | not null                       |
+| `banner_image_url`   | string    | not null                       |
+| `image_urls`         | text      | not null, is an Array          |
 
 + index on `title`
 + index on `developer`
@@ -57,7 +60,7 @@
 + `belongs_to user_id`
 + `belongs_to game_id`
 
-## `game_ownerships`
+## `library_items`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -72,7 +75,7 @@
 + `belongs_to user_id`
 + `belongs_to game_id`
 
-## `game_wishlistings`
+## `wishlist_items`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
