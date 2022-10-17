@@ -8,7 +8,7 @@ It is currently a work-in-progress.
 
 [Solar Live]()
 
-+ [MVP list](mvp-list)
++ [MVP list](MVP-list)
 + [Database schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
