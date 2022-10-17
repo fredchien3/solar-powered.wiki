@@ -16,9 +16,9 @@
 + `GET /api/games/:id` - returns game
 
 ### `cartItems`
-+ `POST /api/cartItems` (gameId) - add a game to the cart of the current user
++ `POST /api/cartItems/:id` (gameId) - add a game to the cart of the current user
 + `GET /api/cartItems` - view the cart of the current user
-+ `DELETE /api/cartItems` (gameId) - remove a game from cart of the current user
++ `DELETE /api/cartItems/:id` (gameId) - remove a game from cart of the current user
 
 ### `libraryItems`
 + `POST /api/libraryItems` (gameId) - add a game to the library of the current user
