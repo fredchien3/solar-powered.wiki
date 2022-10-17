@@ -19,10 +19,10 @@
 + `POST /api/cart` - add a game to cart
 + `DELETE /api/cart` - remove a game from cart
 
-### `gameOwnerships`
+### `libraryItems`
 + `POST /api/game_purchases` - purchase a game
 
-### `gameWishlistings`
+### `wishlistItems`
 + `POST /api/wishlist` - wishlist a game
 + `DELETE /api/wishlist` - remove a game from wishlist
 
