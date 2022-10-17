@@ -6,21 +6,18 @@
 + `/signup`
   + `SessionForm`
 + `/store`
-  + `GamesIndex`
-    + `GameIndexItem`
+  + `StoreHomePage`
+    + `FeaturedSlide`
 + `/users/:userId`
   + `ProfileComponent`
   + `ProfileGamesIndex`
     + `ProfileGamesIndexItem`
 + `/cart`
-  + `CartComponent`
-  + `CartGamesIndex`
-    + `CartGamesIndexItem`
+  + `CartPage`
+    + `CartItem`
++ `/library`
+  + `LibraryPage`
 + `/wishlist`
   + `WishlistComponent`
   + `WishlistGamesIndex`
     + `WishlistGamesIndexItem`
-+ `/library`
-  + `LibraryComponent`
-  + `LibraryGamesIndex`
-    + `LibraryGamesIndexItem`
