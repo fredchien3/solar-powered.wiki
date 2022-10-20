@@ -31,13 +31,13 @@
            gameId: 1
         }
     },
-    gameOwnerships: {
+    libraryItems: {
         1: {
            userId: 11,
            gameId: 1
         }
     },
-    gameWishlistings: {
+    wishlistItems: {
         1: {
            userId: 11,
            gameId: 3
