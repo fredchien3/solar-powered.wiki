@@ -18,7 +18,7 @@ The url 'solar-powered' is a parellel to Steam's [steampowered.com](steampowered
 
 - Game search
 
--Friend requests, inbox, friend messaging
+- Friend requests, inbox, friend messaging
 
 - Video games sorted by genres/tags
 
