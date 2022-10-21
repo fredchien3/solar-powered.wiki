@@ -3,6 +3,8 @@
 [Solar](https://solar-powered.herokuapp.com/) is a clone of the popular online game store Steam, which displays a wide variety of video games for users to shop from.
 The url 'solar-powered' is a parellel to Steam's [steampowered.com](steampowered.com).
 
+<!-- ## Instructions -->
+
 ## Technologies, Libraries, APIs
 
 - React and Redux: handling data on the front end and rendering interactive components
