@@ -16,12 +16,16 @@ The url 'solar-powered' is a parellel to Steam's [steampowered.com](steampowered
 
 ## Future Functionality
 
+- Writing, editing, deleting reviews
+
+- Rating other users' reviews helpful or not helpful
+
 - User profile page, adding friends, user search
+
+- Video game categories and tags
 
 - Game search
 
 - Friend requests, inbox, friend messaging
-
-- Video games sorted by genres/tags
 
 - Solar Community forum
