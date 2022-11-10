@@ -1,56 +1,65 @@
 ```js
 {
-  entities: {
-    games: {
-      1: {
-        id: 1,
-        title: "Skyrim"
-      },
-      2: {
-        id: 2,
-        title: "Fallout 4"
-      },
-      3: {
-        id: 3,
-        title: "Stardew Valley"
-      }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "ford",       
-      },
-      25: {
-        id: 25,
-        username: "dazdarren"
-      }
-    },
-    cartItems: {
-        1: {
-           userId: 25,
-           gameId: 1
-        }
-    },
-    libraryItems: {
-        1: {
-           userId: 11,
-           gameId: 1
-        }
-    },
-    wishlistItems: {
-        1: {
-           userId: 11,
-           gameId: 3
-        }
+  session: {
+    user: {
+      id: 1,
+      username: 'ford'
     }
   },
-  ui: {
-    loading: true/false,
-    modal: true/false
+  games: {
+    1: {
+      id: 1,
+      title: "Skyrim"
+    },
+    2: {
+      id: 2,
+      title: "Fallout 4"
+    },
+    3: {
+      id: 3,
+      title: "Stardew Valley"
+    }
   },
-  errors: {
-    login: ["Incorrect username/password combination"]
+  users: {
+    25: {
+      id: 25,
+      username: "dazdarren"
+    }
   },
-  session: { currentUserId: 25 }
+  cartItems: {
+      1: {
+          userId: 1,
+          gameId: 1
+      }
+  },
+  libraryItems: {
+    currentUser: {
+      1: {
+          userId: 1,
+          gameId: 1
+      }
+    },
+    otherUser: {
+      2: {
+          userId: 25,
+          gameId: 3
+      }
+    }
+  },
+  wishlistItems: {
+    currentUser: {
+      1: {
+          userId: 1,
+          gameId: 2
+      }
+    },
+    otherUser: {
+      2: {
+          userId: 25,
+          gameId: 1
+      }
+    }
+  }
 }
+
 ```
