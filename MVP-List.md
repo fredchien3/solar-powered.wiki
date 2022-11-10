@@ -23,7 +23,7 @@ Solar is an online video game storefront that allows users to shop for, save, an
   + Users can view other users' wishlists
   + Upon checkout, games are removed from wishlist
 
-### 6. Review games (10/21/2022)
+### 6. Review games (11/9/2022)
   + Users can write, edit, and delete reviews for games they own
   + Users can like or dislike other reviews
   + Reviews will be displayed on the game show page
