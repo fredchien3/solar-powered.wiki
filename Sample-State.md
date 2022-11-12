@@ -59,6 +59,21 @@
           gameId: 1
       }
     }
+  },
+  reviews: {
+    1: {
+      authorId: 1,
+      gameId: 1,
+      body: "This is a great game!",
+      recommended: true
+    }
+  },
+  reviewVotes: {
+    1: {
+      reviewId: 1,
+      userId: 25,
+      value: "yes"
+    }
   }
 }
 

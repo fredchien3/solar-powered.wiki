@@ -100,24 +100,26 @@
 | `game_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
 + `author_id` references `users`
 + `game_id` references `games`
 + index on `[:author_id, :game_id], unique: true`
 + `belongs_to author`
 + `belongs_to game`
 
-## `review_likes`
+## `review_votes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `helpful`         | boolean   | not null, indexed              |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `review_id`       | integer   | not null, indexed, foreign key |             
+| `value`           | string    | not null, indexed              |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + `review_id` references `reviews`
-+ index on `[:review_id, :user_id], unique: true`
++  index on `[:review_id, :user_id], unique: true`
 + `belongs_to review`
 + `belongs_to user`
++ `value` must be either "yes", "no", or "funny"
